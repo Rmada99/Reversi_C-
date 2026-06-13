@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ktc\\Documents\\GitHub\\C\u002B\u002B\\Reversi_C-\\Reversi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E745A019-FD79-43EB-92AD-0723EB07DDA4}|Reversi\\Reversi.vcxproj|C:\\Users\\ktc\\Documents\\GitHub\\C\u002B\u002B\\Reversi_C-\\Reversi\\Reversi\\Reversi.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E745A019-FD79-43EB-92AD-0723EB07DDA4}|Reversi\\Reversi.vcxproj|solutionrelative:Reversi\\Reversi.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Reversi.cpp",
+              "DocumentMoniker": "C:\\Users\\ktc\\Documents\\GitHub\\C\u002B\u002B\\Reversi_C-\\Reversi\\Reversi\\Reversi.cpp",
+              "RelativeDocumentMoniker": "Reversi\\Reversi.cpp",
+              "ToolTip": "C:\\Users\\ktc\\Documents\\GitHub\\C\u002B\u002B\\Reversi_C-\\Reversi\\Reversi\\Reversi.cpp*",
+              "RelativeToolTip": "Reversi\\Reversi.cpp*",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAmwMcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-13T04:38:26.338Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
